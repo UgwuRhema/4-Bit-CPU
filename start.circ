@@ -58,24 +58,16 @@
     <a name="circuit" val="main"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="2048000.0"/>
-    <comp lib="0" loc="(170,220)" name="Pin">
+    <comp lib="0" loc="(80,140)" name="Pin">
       <a name="appearance" val="NewPins"/>
+      <a name="width" val="4"/>
     </comp>
-    <comp lib="0" loc="(170,260)" name="Pin">
+    <comp lib="0" loc="(80,160)" name="Pin">
       <a name="appearance" val="NewPins"/>
+      <a name="width" val="4"/>
     </comp>
-    <comp lib="0" loc="(170,390)" name="Pin">
-      <a name="appearance" val="NewPins"/>
+    <comp lib="2" loc="(180,150)" name="Multiplexer">
+      <a name="select" val="4"/>
     </comp>
-    <comp lib="0" loc="(170,430)" name="Pin">
-      <a name="appearance" val="NewPins"/>
-    </comp>
-    <comp lib="1" loc="(290,410)" name="OR Gate"/>
-    <comp lib="1" loc="(300,240)" name="AND Gate"/>
-    <wire from="(170,220)" to="(250,220)"/>
-    <wire from="(170,260)" to="(250,260)"/>
-    <wire from="(170,390)" to="(240,390)"/>
-    <wire from="(170,430)" to="(240,430)"/>
-    <wire from="(250,220)" to="(250,230)"/>
   </circuit>
 </project>
