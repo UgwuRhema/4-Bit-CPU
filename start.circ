@@ -70,5 +70,12 @@
     <comp lib="0" loc="(170,430)" name="Pin">
       <a name="appearance" val="NewPins"/>
     </comp>
+    <comp lib="1" loc="(290,410)" name="OR Gate"/>
+    <comp lib="1" loc="(300,240)" name="AND Gate"/>
+    <wire from="(170,220)" to="(250,220)"/>
+    <wire from="(170,260)" to="(250,260)"/>
+    <wire from="(170,390)" to="(240,390)"/>
+    <wire from="(170,430)" to="(240,430)"/>
+    <wire from="(250,220)" to="(250,230)"/>
   </circuit>
 </project>
