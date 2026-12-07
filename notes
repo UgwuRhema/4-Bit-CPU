@@ -3,3 +3,5 @@
 
 * Understand Logisim -> done
 * Start building 4 bit ALU -> done
+* Build Accumulator Register(like ax/eax/rax) -> done
+* Build PC(Program Counter) and Instruction ROM
