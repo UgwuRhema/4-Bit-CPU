@@ -5,3 +5,6 @@
 * Start building 4 bit ALU -> done
 * Build Accumulator Register(like ax/eax/rax) -> done
 * Build PC(Program Counter) and Instruction ROM
+	Instruction format: bit 7, 6, 5 [->] The Opcode
+						bit 4 [->] ignored for now
+						bit 0, 1, 2, 3 [->] Data/Operand(B)
