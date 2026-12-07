@@ -11,10 +11,6 @@
       <a name="lowDuration" val="4"/>
       <a name="phaseOffset" val="4"/>
     </tool>
-    <tool name="Constant">
-      <a name="value" val="0x0"/>
-      <a name="width" val="4"/>
-    </tool>
   </lib>
   <lib desc="#Gates" name="1"/>
   <lib desc="#Plexers" name="2"/>
@@ -136,10 +132,7 @@
       <a name="label" val="CARRY"/>
       <a name="type" val="output"/>
     </comp>
-    <comp lib="0" loc="(820,470)" name="Pin">
-      <a name="appearance" val="NewPins"/>
-      <a name="label" val="Save"/>
-    </comp>
+    <comp lib="0" loc="(820,470)" name="Constant"/>
     <comp lib="0" loc="(880,170)" name="Probe">
       <a name="appearance" val="NewPins"/>
     </comp>
@@ -184,11 +177,11 @@
     <comp lib="3" loc="(460,40)" name="Adder">
       <a name="width" val="4"/>
     </comp>
-    <comp lib="5" loc="(410,560)" name="ROM">
+    <comp lib="5" loc="(390,560)" name="ROM">
       <a name="addrWidth" val="4"/>
       <a name="appearance" val="logisim_evolution"/>
       <a name="contents">addr/data: 4 8
-0
+2 3 21 40
 </a>
       <a name="label" val="PC_ROM"/>
     </comp>
@@ -222,7 +215,7 @@
     <wire from="(260,390)" to="(420,390)"/>
     <wire from="(260,400)" to="(260,500)"/>
     <wire from="(260,500)" to="(720,500)"/>
-    <wire from="(260,580)" to="(400,580)"/>
+    <wire from="(260,580)" to="(380,580)"/>
     <wire from="(270,200)" to="(270,350)"/>
     <wire from="(270,200)" to="(290,200)"/>
     <wire from="(270,350)" to="(420,350)"/>
@@ -256,10 +249,10 @@
     <wire from="(350,50)" to="(420,50)"/>
     <wire from="(380,180)" to="(380,200)"/>
     <wire from="(380,180)" to="(420,180)"/>
+    <wire from="(380,570)" to="(380,580)"/>
+    <wire from="(380,570)" to="(390,570)"/>
     <wire from="(400,220)" to="(400,230)"/>
     <wire from="(400,220)" to="(420,220)"/>
-    <wire from="(400,570)" to="(400,580)"/>
-    <wire from="(400,570)" to="(410,570)"/>
     <wire from="(440,60)" to="(440,70)"/>
     <wire from="(440,70)" to="(520,70)"/>
     <wire from="(460,110)" to="(620,110)"/>
@@ -283,7 +276,7 @@
     <wire from="(620,70)" to="(620,110)"/>
     <wire from="(630,380)" to="(630,420)"/>
     <wire from="(630,420)" to="(780,420)"/>
-    <wire from="(650,620)" to="(660,620)"/>
+    <wire from="(630,620)" to="(660,620)"/>
     <wire from="(660,620)" to="(660,650)"/>
     <wire from="(660,650)" to="(680,650)"/>
     <wire from="(680,210)" to="(680,260)"/>
