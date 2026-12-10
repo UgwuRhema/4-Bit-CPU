@@ -192,7 +192,7 @@
       <a name="addrWidth" val="4"/>
       <a name="appearance" val="logisim_evolution"/>
       <a name="contents">addr/data: 4 8
-a0
+7 a2
 </a>
       <a name="label" val="PC_ROM"/>
     </comp>
@@ -226,7 +226,6 @@ a0
     <wire from="(1190,200)" to="(1190,220)"/>
     <wire from="(1190,220)" to="(1270,220)"/>
     <wire from="(1250,160)" to="(1250,200)"/>
-    <wire from="(1250,200)" to="(1250,210)"/>
     <wire from="(1270,220)" to="(1270,320)"/>
     <wire from="(140,200)" to="(140,440)"/>
     <wire from="(140,200)" to="(210,200)"/>
